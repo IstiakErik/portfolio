@@ -44,20 +44,21 @@ a:hover {
 p {
     font-size: 16px;
     line-height: 24px;
-    color: #fff;
+    color: #575757;
 }
 
 h4 {
     font-size: 26px;
     font-weight: light;
-    color: #fff;
+    color: #494949;
     letter-spacing: 0.25px;
 }
 
 h1 {
-margin-top: 25%;
+margin-top: 10%;
 font-size: 70px;
 margin-bottom: -30px;
+color: #3a3a3a;
 
 }
 
@@ -130,7 +131,7 @@ html {
     display: inline-block;
     font-size: 16px;
  font-weight: 200;
-     color: #ffffff;
+     color: #252525;
     width: 100%;
     transition: all 0.5s;
     border-top: 1px solid #ffffff00;
@@ -143,7 +144,7 @@ html {
 
 .main-nav li.active a {
     background: #ffffff21;
-    color: #00e1ff80;
+    color: #444b0780;
     border-radius: 30px;
     max-width: 65%;
     margin-left: 20px;
@@ -152,7 +153,7 @@ html {
 .main-nav li:hover a
 {
     background: #ffffff00;
-    color: #00e1ff80;
+    color: #72701980;
     border-radius: 30px;
     max-width: 60%;
     margin-left: 20px;
@@ -254,7 +255,7 @@ html {
 .menu {
   -webkit-transition: -webkit-transform 233ms cubic-bezier(0, 0, 0.21, 1);
   -webkit-overflow-scrolling: touch;
-  background-color: #21527a21;
+  background-color: #00000021;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
   box-sizing: border-box;
@@ -342,7 +343,7 @@ margin-left: 2%;
 .section-heading h2 {
     font-size: 32px;
  font-weight: light;
-     color: #fff;
+     color: #5f5d5d;
   
 }
 
